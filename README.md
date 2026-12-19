@@ -18,7 +18,6 @@ their internship applications in one place.
 - Prepared Functional Requirement Specification (FRS)
 - Created Use Case Diagram and User Stories
 - Designed wireframes for student and admin pages
-- Prepared test cases
 
 ## Documents
 All BA documents are inside the `docs` folder:
@@ -26,14 +25,14 @@ All BA documents are inside the `docs` folder:
 - FRS
 - Use Case Diagram
 - User Stories
-- Test Cases
+- Process Flow
+- Screens Description
 
 ## Wireframes
 All screen designs are inside the `wireframes` folder.
 
 ## Tools Used
 - Microsoft Word
-- Microsoft Excel
 - draw.io
-- Figma
+- Google Drawings
 - GitHub
