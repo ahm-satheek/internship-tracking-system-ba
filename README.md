@@ -30,6 +30,29 @@ All BA documents are inside the `docs` folder:
 
 ## Wireframes
 All screen designs are inside the `wireframes` folder.
+### Login
+![Login](wireframes/05%20-%20Wireframe%20-%20Login.jpg)
+
+### Register
+![Register](wireframes/05%20-%20Wireframe%20-%20Register.jpg)
+
+### Dashboard
+![Dashboard](wireframes/06%20-%20Wireframe%20-%20Dashboard.jpg)
+
+### Students
+![Students](wireframes/07%20-%20Wireframe%20-%20Students.jpg)
+
+### Companies
+![Companies](wireframes/08%20-%20Wireframe%20-%20Companies.jpg)
+
+### Internships
+![Internships](wireframes/09%20-%20Wireframe%20-%20Internships.jpg)
+
+### Applications
+![Applications](wireframes/10%20-%20Wireframe%20-%20Applications.jpg)
+
+### Reports
+![Reports](wireframes/11%20-%20Wireframe%20-%20Reports.jpg)
 
 ## Tools Used
 - Microsoft Word
